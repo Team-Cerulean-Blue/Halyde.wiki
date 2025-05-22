@@ -1,0 +1,1 @@
+Here will be documented all the libraries and APIs included with Halyde.
